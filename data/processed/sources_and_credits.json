@@ -1,0 +1,22 @@
+[
+  {
+    "item": "Movie and series data",
+    "credit": "This product uses the TMDB API but is not endorsed or certified by TMDB. https://www.themoviedb.org"
+  },
+  {
+    "item": "Where to watch data",
+    "credit": "Streaming availability provided by JustWatch, via TMDB. https://www.justwatch.com"
+  },
+  {
+    "item": "Embedding model",
+    "credit": "BAAI/bge-small-en-v1.5 (MIT licence)"
+  },
+  {
+    "item": "Use",
+    "credit": "Educational, non commercial. Do not sell this data. Legal platforms only, no piracy links."
+  },
+  {
+    "item": "Freshness",
+    "credit": "Streaming availability changes monthly. Check the as_of column."
+  }
+]

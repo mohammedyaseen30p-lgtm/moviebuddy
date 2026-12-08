@@ -1,0 +1,1 @@
+"""Movie Buddy package root."""

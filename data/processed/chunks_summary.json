@@ -1,0 +1,18 @@
+{
+  "strategy": "1-document-per-title enriched entity chunking",
+  "chunk_count": 3000,
+  "word_stats": {
+    "min": 25,
+    "median": 85.0,
+    "mean": 89.2,
+    "max": 211
+  },
+  "char_stats": {
+    "min": 200,
+    "median": 589.0,
+    "mean": 609.3,
+    "max": 1312
+  },
+  "chunks_with_watch_options": 3000,
+  "output_file": "data\\processed\\chunks.json"
+}

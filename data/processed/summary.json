@@ -1,0 +1,19 @@
+{
+  "source_workbook": "data\\movie_buddy_starter_3000.xlsx",
+  "processed_dir": "data\\processed",
+  "row_counts": {
+    "Titles": 3000,
+    "Where to watch": 8886,
+    "Data dictionary": 46,
+    "Sources and credits": 5
+  },
+  "validation": {
+    "unique_title_ids": 3000,
+    "movies_count": 2477,
+    "series_count": 523,
+    "unknown_certification_count": 1226,
+    "missing_plot_count": 0,
+    "titles_with_watch_options": 3000,
+    "free_to_watch_titles": 710
+  }
+}

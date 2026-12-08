@@ -1,0 +1,14 @@
+# Offline data ingestion
+openpyxl>=3.1.2
+
+# Embeddings & local vector store (ONNX only — no PyTorch / sentence-transformers)
+fastembed>=0.4.0
+chromadb>=0.5.0
+
+# Groq free-tier LLM client & config
+groq>=0.11.0
+python-dotenv>=1.0.1
+
+# Lightweight web server for UI & API (single-worker friendly for 512 MB RAM)
+fastapi>=0.115.0
+uvicorn>=0.30.0
